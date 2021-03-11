@@ -1,11 +1,11 @@
 Welcome to Project 3: Microbiome Phylogenetic Tree Pipeline's Design Document
 
-Overview:
+##Overview:
 - A high-level summary that your classmates, and more importantly, your client (faculty member), should understand. It should be no more than 3 paragraphs long.
 
 This project aims to develop a bioinformatics pipeline to be used for microbiome data analysis. Here, we take in a list of microbial species names (or microbial metagenomics reads) and output a phylogenetic tree with the branch length.
 
-Context:
+##Context:
 - A description of the problem at hand, why this project is necessary and what people need to know to assess this project.
 
 This project is important for future metagenomic data analysis. If a list of microbial taxa names is obtained from analyzing the raw metagenomic sequences, we need a way to know their phylogenetic relationship (with the branch length) for other downstream analysis.   
