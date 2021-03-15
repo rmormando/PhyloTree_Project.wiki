@@ -14,7 +14,7 @@ This project aims to develop a bioinformatics pipeline to be used for microbiome
 
 Data analysis using phylogenetic trees has become an incredible tool for looking at taxonomic relationships between various species. For metagenomic data analysis, most of the outputs are a list of microbial taxa names from analyzing raw metagenomic sequences. However, for such analysis and downstream utilization, it's imperative that the phylogenetic relationship - with the branch length - is available. Though this is possible to do, it's a tedious process.
 
-The proposed project here aims to remedy this gap through the development of a functional pipeline to streamline this process. This project was graciously provided to us by the Dong and Gao labs of Loyola University Chicago's Stritch School of Medicine, who have been making efforts to propose a project that will generate a microbiome phylogenetic tree pipeline.
+The proposed project here aims to remedy this gap through the development of a functional pipeline to streamline this process. This project was graciously provided to us by the Dong and Gao labs of Loyola University Chicago's Stritch School of Medicine.
 
 This pipeline is broken down into two steps: assembly and visualization. First, it will take in either a list of microbial taxonomic species names or microbial metagenomics reads. Finally, it will output a phylogenetic tree with the branch length.
 
@@ -22,17 +22,17 @@ This pipeline is broken down into two steps: assembly and visualization. First, 
 ## Context:
 - A description of the problem at hand, why this project is necessary and what people need to know to assess this project.
 
-This project is important for future metagenomic data analysis. If a list of microbial taxa names is obtained from analyzing the raw metagenomic sequences, we need a way to know their phylogenetic relationship (with the branch length) for other downstream analyses.   
+A technique that has been gaining popularity over the years for investigating microbial communities is metagenomics. Metagenomic analysis directly obtains genomic sequences from various environments and uses such data to mine through and discover novel organisms. Characterization of novel species relies on comparisons of similar microbial communities. The main method in which these comparisons happen is by placing the newly identified species into the tree of life. To do this, phylogenetic marker genes are processed and used to build phylogenetic trees.
+
+Phylogenetic trees are widely used for genetic and evolutionary studies in various organisms. Once a new genome is sequenced their taxonomic identities can be determined by inserting them into prebuilt species trees. Advanced sequencing technologies have dramatically increased the data available for constructing phylogenetic trees based on various data inputs. There are various existing software platforms that allow for researchers to infer phylogenies, but most of these platforms require users to manually download genomic data, clean and align sequences, or visualize the tree themselves. These laborious and time-consuming steps might impede or even skew tree reconstruction, especially if one is to input all the data themselves and if the number of species is a lot. Hence, there is a clear need for an efficient pipeline that can reduce the time required for phylogenetic tree building processes with various input data.
+
+This project aims to develop a bioinformatics pipeline to be used for microbiome data analysis. Here, we allow for input data to be a simple list of microbial species or entire microbial metagenomic reads and output a phylogenetic tree of the data with the branch length. This pipeline is user-friendly and is an efficient and powerful alternative to previously made software platforms.
 
 
-## Goals & Non-Goals:
-Goals should:
-- describe how the user will benefit from your project 
-- specify how you will measure success
-Non-Goals are equally important to describe which problems you won’t be fixing so everyone is on the same page.
+## Goals:
 
-Build a quality pipeline that prepares a phylogenetic tree from the taxonomic name or metagenomic raw reads for downstream analysis and other applications
-Document the process with step-by-step instructions
+- Build a quality pipeline that prepares a phylogenetic tree from taxonomic names or metagenomic raw reads
+- Document the process with step-by-step instructions
 
 
 ## Proposed Solution:
