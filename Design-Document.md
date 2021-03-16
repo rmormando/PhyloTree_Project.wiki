@@ -51,6 +51,18 @@ The goal is to construct a bioinformatics pipeline that can either extract the t
 
 ## Milestones:
 
+Here is a tentative timeline for the process of this project. Each cell in the table contains a note of what each person will plan to accomplish that week. We made efforts to divide the tasks equally and according to each other's strengths - as this is a team effort and we want everyone to work together to produce a working and efficient pipeline.
+
+The main focus for each person is listed below. Although that is what the person will dedicate most of their time to, everyone will be working together to ensure equal work efforts and to check the code. 
+
+**Focus:**
+
+Rita: Design Document, Application Note, Documentation, creating test data, visualizing the output tree
+ 
+Rohan: Creating a local database and retrieving the data, creating test data, visualizing the output tree
+
+Delaney: Aligning the retrieved data, creating test data, visualizing the output tree
+
 
 
 Week | Notable Happenings | Rita | Rohan | Delaney
