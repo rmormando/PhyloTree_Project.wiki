@@ -39,6 +39,7 @@ This project aims to develop a bioinformatics pipeline to be used for microbiome
 
 The goal is to construct a bioinformatics pipeline that can either extract the tree from other public resources (e.g., tree of life) using the microbial taxa names, or identify marker gene sequences from the metagenomic reads and build the phylogenetic tree from the scratch.  
 
+![Proposed solution PNG](https://github.com/rmormando/PhyloTree_Project/blob/12f507e4aa5709fe32373cc22702bc9ffc6d3bff/ProposedSol-Phlyo.png)
 
 ## Milestones:
 
