@@ -43,6 +43,25 @@ This particular problem has had many extensive attempts of being solved, and alt
 
 The goal is to construct a bioinformatics pipeline that can either extract the tree from other public resources (e.g., tree of life) using the microbial taxa names, or identify marker gene sequences from the metagenomic reads and build the phylogenetic tree from the scratch.  
 
+**Useful Background:**
+We found a number of resources that gave us a general understanding of other applications that have attempted to answer this question.
+
+- Interactive Tree of Life (iTOL)
+  - https://itol.embl.de/
+- NCBI’s Genome Database
+  - https://www.ncbi.nlm.nih.gov/genome/ 
+- PhySpeTree
+  - Input data:  concatenated highly conserved proteins and small subunit ribosomal RNA sequences
+  - Output: a reconstructed phlyogenentic species tree
+  - https://bmcecolevol.biomedcentral.com/articles/10.1186/s12862-019-1541-x
+- SNPhylo
+  - Input data: SNP datasets
+  - Output: a phlyogenentic tree
+  - https://bmcgenomics.biomedcentral.com/articles/10.1186/1471-2164-15-162
+- ezTree
+  - Input data: uncultivated species retrieved from environmental samples
+  - Output: build phylogenetic trees from the marker genes
+  - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5780852/
 
 
 ![Proposed solution PNG](https://github.com/rmormando/PhyloTree_Project/blob/12f507e4aa5709fe32373cc22702bc9ffc6d3bff/ProposedSol-Phlyo.png)
