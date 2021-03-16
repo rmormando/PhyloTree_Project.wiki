@@ -43,3 +43,14 @@ The goal is to construct a bioinformatics pipeline that can either extract the t
 
 ## Milestones:
 
+Week | Notable Happenings | Rita | Rohan | Delaney
+-------------|--------|-------|-------
+March 9 | -- | Spring Break | Spring Break | Spring Break
+March 16 | Repo Check #1, Mar 18 -- Initial Group Presentation, Mar 23/25 | Prepare presentation, plan out weekly milestones, add to powerpoint | Implementation research, add to powerpoint | Introduction, gather background information, add to powerpoint
+March 23 | -- | Keep GitHub Wiki up to date, integrate code to derive tree, meet with Dr. Dong and Dr. Gao | Integrate code to access GenBank FASTA files, integrate code to derive tree, meet with Dr. Dong and Dr. Gao | Integrate code to access Clustal-Omega for alignment, integrate code to derive tree, meet with Dr. Dong and Dr. Gao
+March 30 | Progress Presentation #1, Apr 1 | Test code ready to present for specific task | Test code ready to present for specific task | Test code ready to present for specific task
+April 6 | Repo Check #2, Apr 8 | Begin testing code with others, begin App Note | Finalize tree visualization methods, run through test data | Finalize tree visualization methods, run through test data
+April 13 | Progress Presentation #3, Apr 15 -- App Note Draft, Apr 15 | Finalize code and troubleshoot, Finalize App Note Draft | Clean up code, build final presentation | Clean up code, build final presentation
+April 20 | Repo Check #3, Apr 22 | Finishing touches and ensure everything works properly | Finishing touches and ensure everything works properly | Finishing touches and ensure everything works properly
+April 27 | Final Presentation, Apr 27-29 | Final Presentations, Finalize App Note | Final Presentations | Final Presentations
+May 6 | Final Project Code due -- Final App Note Due | Turn it in! | Turn it in! | Turin it in!
