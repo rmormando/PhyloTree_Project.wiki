@@ -20,6 +20,14 @@ This project aims to develop a bioinformatics pipeline to be used for microbiome
 
 ## Context:
 
+Data analysis using phylogenetic trees has become an incredible tool for looking at taxonomic relationships between various species. For metagenomic data analysis, most of the outputs are a list of microbial taxa names from analyzing raw metagenomic sequences. However, for such analysis and downstream utilization, it's imperative that the phylogenetic relationship is available. 
+
+The problem that we’re trying to solve through this project is there is no efficient way to create a phylogenetic tree just from microbial species names or metagenomic reads. This can be done through a tedious procedure of pulling phylogenetic trees from another source (e.g. Tree of Life) or fully constructing a tree from scratch, but such processes require multiple steps and software. The proposed project here aims to remedy this gap through the development of a functional pipeline to streamline this process. With that, this problem is interesting and necessary to the Dong and Gao labs of Loyola University Chicago’s Stritch School of Medicine so that they may perform more downstream metagenomic analysis with such data. 
+
+In this project, we will specifically try to output a phylogenetic tree with only the microbial taxonomic names along with FASTA files of specified metagenomes as input. We will gather the FASTA files of either input and create a local database within the pipeline itself. 
+
+This particular problem has had many extensive attempts of being solved, and although the work proposed here has many similarities to those pre-existing efforts, it is useful in attempting to further piece together the world of phylogenetics.
+
 
 
 ## Goals & Non-Goals:
