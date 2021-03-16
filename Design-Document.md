@@ -10,18 +10,6 @@ All are part of the Bioinformatics Program at Loyola University Chicago.
 
 ## Overview:
 
-This project aims to develop a bioinformatics pipeline to be used for microbiome data analysis. Here, we take in a list of microbial species names (or microbial metagenomics reads) and output a phylogenetic tree with the branch length.
-
-Data analysis using phylogenetic trees has become an incredible tool for looking at taxonomic relationships between various species. For metagenomic data analysis, most of the outputs are a list of microbial taxa names from analyzing raw metagenomic sequences. However, for such analysis and downstream utilization, it's imperative that the phylogenetic relationship - with the branch length - is available. Though this is possible to do, it's a tedious process.
-
-The proposed project here aims to remedy this gap through the development of a functional pipeline to streamline this process. This project was graciously provided to us by the Dong and Gao labs of Loyola University Chicago's Stritch School of Medicine.
-
-This pipeline is broken down into two steps: assembly and visualization. First, it will take in either a list of microbial taxonomic species names or microbial metagenomics reads. Finally, it will output a phylogenetic tree with the branch length.
-
-
-## Context:
-- A description of the problem at hand, why this project is necessary and what people need to know to assess this project.
-
 A technique that has been gaining popularity over the years for investigating microbial communities is metagenomics. Metagenomic analysis directly obtains genomic sequences from various environments and uses such data to mine through and discover novel organisms. Characterization of novel species relies on comparisons of similar microbial communities. The main method in which these comparisons happen is by placing the newly identified species into the tree of life. To do this, phylogenetic marker genes are processed and used to build phylogenetic trees.
 
 Phylogenetic trees are widely used for genetic and evolutionary studies in various organisms. Once a new genome is sequenced their taxonomic identities can be determined by inserting them into prebuilt species trees. Advanced sequencing technologies have dramatically increased the data available for constructing phylogenetic trees based on various data inputs. There are various existing software platforms that allow for researchers to infer phylogenies, but most of these platforms require users to manually download genomic data, clean and align sequences, or visualize the tree themselves. These laborious and time-consuming steps might impede or even skew tree reconstruction, especially if one is to input all the data themselves and if the number of species is a lot. Hence, there is a clear need for an efficient pipeline that can reduce the time required for phylogenetic tree building processes with various input data.
@@ -29,19 +17,33 @@ Phylogenetic trees are widely used for genetic and evolutionary studies in vario
 This project aims to develop a bioinformatics pipeline to be used for microbiome data analysis. Here, we allow for input data to be a simple list of microbial species or entire microbial metagenomic reads and output a phylogenetic tree of the data with the branch length. This pipeline is user-friendly and is an efficient and powerful alternative to previously made software platforms.
 
 
-## Goals:
+
+## Context:
+
+
+
+## Goals & Non-Goals:
 
 - Build a quality pipeline that prepares a phylogenetic tree from taxonomic names or metagenomic raw reads
 - Document the process with step-by-step instructions
+- Will only be using either taxonomic names or metagenomic FASTA files as input data sets to perform pipeline tasks
+- Will only be outputting phylogenetic trees (with the branch lengths) for final product
+
 
 
 ## Proposed Solution:
 
 The goal is to construct a bioinformatics pipeline that can either extract the tree from other public resources (e.g., tree of life) using the microbial taxa names, or identify marker gene sequences from the metagenomic reads and build the phylogenetic tree from the scratch.  
 
+
+
 ![Proposed solution PNG](https://github.com/rmormando/PhyloTree_Project/blob/12f507e4aa5709fe32373cc22702bc9ffc6d3bff/ProposedSol-Phlyo.png)
 
+
+
 ## Milestones:
+
+
 
 Week | Notable Happenings | Rita | Rohan | Delaney
 -----|--------------------|------|-------|--------
