@@ -1,6 +1,6 @@
 # Welcome to Project 3: Microbiome Phylogenetic Tree Pipeline's Design Document
 
-This project was compiled by Rita Mormando, Olivia Larsen, Rohan Rajagopal, and Delaney Sauer as part of Dr. Wheeler's COMP 383/483 Computational Biology class.
+This project was compiled by Rita Mormando, Rohan Rajagopal, and Delaney Sauer as part of Dr. Wheeler's COMP 383/483 Computational Biology class.
 
 All are part of the Bioinformatics Program at Loyola University Chicago.
 
