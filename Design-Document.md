@@ -64,6 +64,18 @@ We found a number of resources that gave us a general understanding of other app
   - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5780852/
 
 
+**Pipeline Breakdown**
+We will be testing the code with a sample data set (provided in the repo) of both taxonomic species names and pre-downloaded FASTA files. We aim to use identical species for both of the input data to make sure both methods will produce the same result. 
+
+The pipeline is broken down into three steps: retrieval, aligning, and visualization. All steps were developed in Python and are automated by one Bash shell script, so it is easy for advanced developers to expand our steps laid out here or to integrate our work with other phylogenetic tools.
+
+First, it will take in either a list of microbial taxonomic species names or microbial metagenomics reads. The goal here would be to create two separate ‘modules’ depending on the type of input data. If the species names are given, the pipeline will choose the module that automatically handles sequence download, cleaning, alignment, and tree reconstruction. This module will also attempt to extend prebuilt trees by inserting new organisms in which their genome annotations may be incomplete. To accomplish this, the pipeline will access the individual species names and find each FASTA file by creating a local database with the command line that will allow access into NCBI’s GenBank database. On the other hand, if the input data is to be derived from FASTA files themselves, the pipeline will choose a separate module to parse through the data without needing to create a local database. This way the tree will be reconstructed directly with the sequences provided.
+
+Second, the retrieved sequences will be cleaned up and a multiple sequence alignment will be performed by accessing Clustal-Omega’s software. 
+
+Finally, the aligned sequences will be reconstructed in a species tree using FastTree and further visualized for future downstream analysis with iTOL. The taxonomy of the species will be directly retrieved from NCBI’s Taxonomy database. iTOL is a powerful online tool that allows for tree display, annotation, and manual configuration. It’s also very user-friendly and if further annotation is to be done, the derived tree from this pipeline can be imported into its database.
+
+
 ![Proposed solution PNG](https://github.com/rmormando/PhyloTree_Project/blob/12f507e4aa5709fe32373cc22702bc9ffc6d3bff/ProposedSol-Phlyo.png)
 
 
