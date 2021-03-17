@@ -35,15 +35,16 @@ This particular problem has had many extensive attempts of being solved, and alt
 - Build a quality pipeline that prepares a phylogenetic tree from taxonomic names or metagenomic raw reads
 - Document the process with step-by-step instructions
 - Will only be using either taxonomic names or metagenomic FASTA files as input data sets to perform pipeline tasks
-- Will only be outputting phylogenetic trees (with the branch lengths) for final product
+- Will only be outputting phylogenetic trees (with the branch lengths) for the final product
 
 
 
 ## Proposed Solution:
 
-The goal is to construct a bioinformatics pipeline that can either extract the tree from other public resources (e.g., tree of life) using the microbial taxa names, or identify marker gene sequences from the metagenomic reads and build the phylogenetic tree from the scratch.  
+The goal is to construct a bioinformatics pipeline that can either extract the tree from other public resources (e.g., Tree of Life) using the microbial taxa names, or identify marker gene sequences from the metagenomic reads and build the phylogenetic tree from the scratch.  
 
 **Useful Background:**
+ 
 We found a number of resources that gave us a general understanding of other applications that have attempted to answer this question.
 
 - Interactive Tree of Life (iTOL)
@@ -64,7 +65,8 @@ We found a number of resources that gave us a general understanding of other app
   - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5780852/
 
 
-**Pipeline Breakdown**
+**Pipeline Breakdown:**
+ 
 We will be testing the code with a sample data set (provided in the repo) of both taxonomic species names and pre-downloaded FASTA files. We aim to use identical species for both of the input data to make sure both methods will produce the same result. 
 
 The pipeline is broken down into three steps: retrieval, aligning, and visualization. All steps were developed in Python and are automated by one Bash shell script, so it is easy for advanced developers to expand our steps laid out here or to integrate our work with other phylogenetic tools.
